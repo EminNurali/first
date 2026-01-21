@@ -174,7 +174,6 @@
 #        print(x)
 #except ValueError:
 #    print("нужно вести число")
-
 try:
     x=int(input())
     if x >0:
